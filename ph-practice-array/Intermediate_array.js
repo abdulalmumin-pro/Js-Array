@@ -33,14 +33,34 @@ console.log(number);
 
 // 6. Sort an array of names alphabetically. Log the result.
 
+const friend = ['jamal', 'abid', 'kamal', 'babul']
+friend.sort();
+console.log(friend);
+
 
 
 // 7. Sort an array of numbers in ascending order, keeping numeric order correct (not string order).
 
-
+const numeric = [4, 7, 5, 2, 1, 6, 100, 500, 200, 3, 8, 9]
+numeric.sort((a, b) => a-b);
+console.log(numeric);
 
 // 8. Given an array of numbers, log only the values greater than 10, using a loop.
 
 
+const num3 = [3, 5, 7, 3, 8 , 15, 59]
+for(let i = 1; i < num3.length; i++){
+    if(num3[i] > 10){
+        console.log(num3[i]);
+    }
+}
+
 
 // 9. Given an array of numbers, calculate and log the total sum, using a loop.
+
+let number1 = [5, 6, 3, 8, 9, 4]
+let sum = 0;
+for(let i = 0; i <= number1.length; i++){
+    sum += number1[i];
+    console.log(i, sum);
+}
